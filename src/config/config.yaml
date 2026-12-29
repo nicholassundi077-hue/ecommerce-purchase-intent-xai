@@ -1,0 +1,38 @@
+paths:
+  raw_data: "dataset/ecommerce_sessions.csv"
+  data_dictionary: "dataset/data_dictionary.csv"
+  model_artifact: "models/best_model_pipeline.joblib"
+  metadata_artifact: "models/model_metadata.json"
+  reports_dir: "reports"
+  mlflow_tracking_uri: "sqlite:///mlflow.db"
+
+ml:
+  target_col: "Converted"
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
+  categorical_cols:
+    - "Month"
+    - "VisitorType"
+    - "OperatingSystems"
+    - "Browser"
+    - "Region"
+    - "TrafficType"
+  boolean_cols:
+    - "Weekend"
+  numeric_cols:
+    - "Administrative"
+    - "Administrative_Duration"
+    - "Informational"
+    - "Informational_Duration"
+    - "ProductRelated"
+    - "ProductRelated_Duration"
+    - "BounceRates"
+    - "ExitRates"
+    - "PageValues"
+    - "SpecialDay"
+
+business:
+ 
+  conversion_value: 100.0
+  intervention_cost: 10.0

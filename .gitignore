@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+catboost_info/
+mlflow.db
+.venv/
+venv/
+.env
